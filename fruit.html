@@ -28,341 +28,760 @@
 
     body {
       font-family: "Cairo", sans-serif;
-      direction: rtl;
-      color: #fff;
+      background: #f6f9f5;
+      color: #26372e;
       overflow-x: hidden;
-      background: #123c28;
     }
 
-    .page {
-      min-height: 100vh;
-
-      display: flex;
-      flex-direction: column;
-
-      position: relative;
-      overflow: hidden;
-
-      background:
-        radial-gradient(
-          circle at 10% 15%,
-          rgba(255, 210, 70, 0.25),
-          transparent 28%
-        ),
-        radial-gradient(
-          circle at 90% 85%,
-          rgba(133, 220, 143, 0.18),
-          transparent 30%
-        ),
-        linear-gradient(
-          135deg,
-          #0d3c26 0%,
-          #17603a 45%,
-          #288a50 100%
-        );
+    a {
+      text-decoration: none;
     }
 
-    .shape-one {
-      width: 420px;
-      height: 420px;
-
-      position: absolute;
-
-      top: -220px;
-      right: -150px;
-
-      border-radius: 50%;
-
-      border: 70px solid rgba(255, 255, 255, 0.04);
+    img {
+      width: 100%;
+      display: block;
     }
 
-    .shape-two {
-      width: 500px;
-      height: 500px;
-
-      position: absolute;
-
-      bottom: -300px;
-      left: -200px;
-
-      border-radius: 50%;
-
-      border: 80px solid rgba(255, 255, 255, 0.04);
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
     }
 
-    /* HEADER */
+    /* =========================================
+       HEADER
+    ========================================= */
 
     header {
-      width: 100%;
+      height: 92px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(16px);
+
+      border-bottom: 1px solid rgba(20, 70, 40, 0.08);
+    }
+
+    .header-inner {
+      height: 100%;
 
       display: flex;
-      justify-content: space-between;
       align-items: center;
-
-      padding: 25px 6%;
-
-      position: relative;
-      z-index: 10;
-
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-
-      background: rgba(11, 53, 32, 0.2);
-
-      backdrop-filter: blur(14px);
+      justify-content: space-between;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 15px;
+      gap: 14px;
     }
 
     .logo {
       width: 55px;
       height: 55px;
 
+      border-radius: 18px;
+
       display: flex;
-      justify-content: center;
       align-items: center;
+      justify-content: center;
 
-      border-radius: 17px;
+      background: linear-gradient(135deg, #133d28, #2d8254);
 
-      background: rgba(255, 255, 255, 0.14);
-
-      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: white;
 
       font-family: "Noto Kufi Arabic", sans-serif;
-
       font-size: 23px;
       font-weight: 800;
+
+      box-shadow: 0 12px 30px rgba(26, 105, 61, 0.22);
     }
 
-    .brand-text h2 {
+    .brand h2 {
       font-family: "Noto Kufi Arabic", sans-serif;
-
-      font-size: 18px;
-      font-weight: 700;
+      font-size: 17px;
+      color: #153924;
     }
 
-    .brand-text span {
-      font-size: 12px;
-
-      color: rgba(255, 255, 255, 0.65);
+    .brand p {
+      margin-top: 3px;
+      font-size: 11px;
+      color: #939d97;
     }
 
-    .home-button {
+    nav {
       display: flex;
       align-items: center;
-
-      gap: 9px;
-
-      padding: 11px 20px;
-
-      border-radius: 50px;
-
-      color: #fff;
-
-      text-decoration: none;
-
-      border: 1px solid rgba(255, 255, 255, 0.16);
-
-      background: rgba(255, 255, 255, 0.1);
-
-      font-size: 14px;
-      font-weight: 700;
-
-      transition: 0.3s ease;
+      gap: 8px;
     }
 
-    .home-button:hover {
-      background: #fff;
-      color: #195a37;
+    nav a {
+      color: #53645a;
 
-      transform: translateY(-2px);
-    }
+      padding: 9px 14px;
 
-    /* MAIN */
-
-    main {
-      flex: 1;
-
-      display: flex;
-      justify-content: center;
-      align-items: center;
-
-      position: relative;
-      z-index: 5;
-
-      padding: 70px 25px;
-    }
-
-    .hero {
-      width: 100%;
-      max-width: 1100px;
-
-      text-align: center;
-    }
-
-    .icon {
-      width: 110px;
-      height: 110px;
-
-      margin: 0 auto 30px;
-
-      display: flex;
-      justify-content: center;
-      align-items: center;
-
-      border-radius: 32px;
-
-      background: rgba(255, 255, 255, 0.12);
-
-      border: 1px solid rgba(255, 255, 255, 0.15);
-
-      backdrop-filter: blur(15px);
-
-      font-size: 58px;
-
-      box-shadow:
-        0 25px 60px rgba(0, 0, 0, 0.15);
-    }
-
-    .badge {
-      display: inline-block;
-
-      padding: 7px 18px;
-
-      margin-bottom: 20px;
-
-      border-radius: 50px;
-
-      background: rgba(255, 255, 255, 0.1);
-
-      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 30px;
 
       font-size: 13px;
       font-weight: 700;
 
-      color: rgba(255, 255, 255, 0.8);
+      transition: 0.3s;
     }
 
-    h1 {
-      font-family: "Noto Kufi Arabic", sans-serif;
-
-      font-size: clamp(42px, 7vw, 82px);
-
-      line-height: 1.4;
-
-      margin-bottom: 18px;
-
-      font-weight: 800;
+    nav a:hover {
+      color: #177042;
+      background: #edf6ef;
     }
 
-    .description {
-      max-width: 700px;
-
-      margin: 0 auto 40px;
-
-      font-size: 18px;
-      line-height: 2.1;
-
-      color: rgba(255, 255, 255, 0.72);
+    .back-home {
+      color: white !important;
+      background: #17623b;
     }
 
-    .status {
-      display: inline-flex;
+    .back-home:hover {
+      background: #21834f;
+    }
+
+    /* =========================================
+       HERO
+    ========================================= */
+
+    .hero {
+      min-height: 660px;
+
+      position: relative;
+
+      display: flex;
       align-items: center;
 
-      gap: 10px;
+      color: white;
+
+      background:
+        linear-gradient(
+          90deg,
+          rgba(7, 42, 25, 0.94) 0%,
+          rgba(11, 68, 38, 0.83) 46%,
+          rgba(11, 67, 39, 0.30) 100%
+        ),
+        url("https://images.unsplash.com/photo-1729622493745-03ca9590c64a?auto=format&fit=crop&w=1800&q=85");
+
+      background-position: center;
+      background-size: cover;
+    }
+
+    .hero-content {
+      max-width: 690px;
+
+      padding: 90px 0;
+    }
+
+    .hero-label {
+      display: inline-flex;
+
+      padding: 7px 17px;
+
+      border: 1px solid rgba(255, 255, 255, 0.19);
+      border-radius: 40px;
+
+      background: rgba(255, 255, 255, 0.10);
+
+      font-size: 13px;
+      font-weight: 700;
+
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: "Noto Kufi Arabic", sans-serif;
+
+      font-size: clamp(40px, 6vw, 72px);
+
+      line-height: 1.45;
+
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: #e8c95f;
+    }
+
+    .hero-description {
+      max-width: 620px;
+
+      font-size: 17px;
+      line-height: 2.2;
+
+      color: rgba(255, 255, 255, 0.82);
+
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
 
       padding: 13px 24px;
 
       border-radius: 50px;
 
-      background: rgba(255, 255, 255, 0.12);
+      font-weight: 700;
+      font-size: 14px;
 
-      border: 1px solid rgba(255, 255, 255, 0.13);
-
-      color: #fff;
-
-      font-weight: 600;
+      transition: 0.3s;
     }
 
-    .status-dot {
-      width: 9px;
-      height: 9px;
-
-      border-radius: 50%;
-
-      background: #a7f4a7;
-
-      box-shadow:
-        0 0 15px rgba(167, 244, 167, 0.8);
+    .button-primary {
+      background: #fff;
+      color: #17623b;
     }
 
-    footer {
-      position: relative;
-      z-index: 5;
+    .button-primary:hover {
+      transform: translateY(-3px);
+      background: #eef7f0;
+    }
+
+    .button-outline {
+      border: 1px solid rgba(255, 255, 255, 0.30);
+
+      color: white;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .button-outline:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    /* =========================================
+       SECTION COMMON
+    ========================================= */
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-heading {
+      max-width: 750px;
+
+      margin: 0 auto 50px;
 
       text-align: center;
+    }
 
-      padding: 20px;
+    .section-tag {
+      display: inline-block;
 
-      color: rgba(255, 255, 255, 0.5);
+      padding: 6px 17px;
+
+      border-radius: 40px;
+
+      color: #257047;
+      background: #eaf5ed;
+
+      font-size: 12px;
+      font-weight: 700;
+
+      margin-bottom: 14px;
+    }
+
+    .section-heading h2 {
+      font-family: "Noto Kufi Arabic", sans-serif;
+
+      font-size: clamp(28px, 4vw, 42px);
+
+      color: #173a27;
+
+      margin-bottom: 14px;
+    }
+
+    .section-heading p {
+      color: #7c8981;
+
+      line-height: 2.1;
+
+      font-size: 15px;
+    }
+
+    /* =========================================
+       INTRO
+    ========================================= */
+
+    .intro {
+      background: white;
+    }
+
+    .intro-grid {
+      display: grid;
+
+      grid-template-columns: 1fr 1fr;
+
+      gap: 60px;
+
+      align-items: center;
+    }
+
+    .intro-image {
+      height: 520px;
+
+      overflow: hidden;
+
+      border-radius: 35px;
+
+      box-shadow: 0 25px 60px rgba(24, 68, 42, 0.13);
+    }
+
+    .intro-image img {
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .intro-content .small {
+      color: #268052;
+
+      font-weight: 800;
+
+      margin-bottom: 10px;
+    }
+
+    .intro-content h2 {
+      font-family: "Noto Kufi Arabic", sans-serif;
+
+      color: #183b28;
+
+      font-size: clamp(28px, 4vw, 43px);
+
+      line-height: 1.6;
+
+      margin-bottom: 20px;
+    }
+
+    .intro-content p {
+      color: #718078;
+
+      line-height: 2.25;
+
+      font-size: 15px;
+
+      margin-bottom: 15px;
+    }
+
+    .mini-points {
+      margin-top: 28px;
+
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+
+      gap: 14px;
+    }
+
+    .mini-point {
+      padding: 16px;
+
+      border-radius: 17px;
+
+      background: #f3f8f3;
+
+      color: #335a43;
+
+      font-weight: 700;
+
+      font-size: 13px;
+    }
+
+    /* =========================================
+       FEATURES
+    ========================================= */
+
+    .features {
+      background:
+        radial-gradient(
+          circle at 8% 20%,
+          rgba(36, 135, 77, 0.09),
+          transparent 30%
+        ),
+        #f5f8f4;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+
+      gap: 20px;
+    }
+
+    .feature-card {
+      background: white;
+
+      padding: 32px 25px;
+
+      border-radius: 24px;
+
+      border: 1px solid rgba(22, 84, 47, 0.07);
+
+      box-shadow: 0 15px 40px rgba(23, 52, 35, 0.05);
+
+      transition: 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .feature-icon {
+      width: 58px;
+      height: 58px;
+
+      border-radius: 18px;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      background: #eaf6ed;
+
+      font-size: 27px;
+
+      margin-bottom: 20px;
+    }
+
+    .feature-card h3 {
+      color: #244733;
+
+      font-size: 17px;
+
+      margin-bottom: 10px;
+    }
+
+    .feature-card p {
+      color: #818c85;
+
+      font-size: 13px;
+
+      line-height: 2;
+    }
+
+    /* =========================================
+       PRODUCTS
+    ========================================= */
+
+    .products {
+      background: white;
+    }
+
+    .product-grid {
+      display: grid;
+
+      grid-template-columns: repeat(3, 1fr);
+
+      gap: 24px;
+    }
+
+    .product-card {
+      overflow: hidden;
+
+      border-radius: 27px;
+
+      background: #fff;
+
+      border: 1px solid #edf1ed;
+
+      box-shadow: 0 15px 45px rgba(28, 52, 37, 0.07);
+
+      transition: 0.35s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-7px);
+    }
+
+    .product-image {
+      height: 260px;
+
+      overflow: hidden;
+    }
+
+    .product-image img {
+      height: 100%;
+      object-fit: cover;
+
+      transition: transform 0.5s;
+    }
+
+    .product-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .product-content {
+      padding: 25px;
+    }
+
+    .product-content h3 {
+      font-family: "Noto Kufi Arabic", sans-serif;
+
+      color: #214732;
+
+      margin-bottom: 10px;
+
+      font-size: 18px;
+    }
+
+    .product-content p {
+      color: #7b8880;
+
+      line-height: 2;
+
+      font-size: 13px;
+    }
+
+    /* =========================================
+       QUALITY
+    ========================================= */
+
+    .quality {
+      background: #173f2b;
+      color: white;
+    }
+
+    .quality-box {
+      display: grid;
+
+      grid-template-columns: 1fr 1fr;
+
+      gap: 55px;
+
+      align-items: center;
+    }
+
+    .quality h2 {
+      font-family: "Noto Kufi Arabic", sans-serif;
+
+      font-size: clamp(28px, 4vw, 45px);
+
+      line-height: 1.6;
+
+      margin-bottom: 20px;
+    }
+
+    .quality p {
+      color: rgba(255, 255, 255, 0.72);
+
+      line-height: 2.2;
+
+      margin-bottom: 25px;
+    }
+
+    .quality-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .quality-list div {
+      padding: 14px 17px;
+
+      border-radius: 14px;
+
+      background: rgba(255, 255, 255, 0.08);
+
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .quality-image {
+      height: 430px;
+
+      border-radius: 30px;
+
+      overflow: hidden;
+    }
+
+    .quality-image img {
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* =========================================
+       CONTACT CTA
+    ========================================= */
+
+    .contact {
+      background: #f6f8f5;
+    }
+
+    .contact-box {
+      padding: 55px;
+
+      border-radius: 35px;
+
+      background:
+        radial-gradient(
+          circle at 10% 10%,
+          rgba(255, 216, 86, 0.15),
+          transparent 30%
+        ),
+        linear-gradient(135deg, #17633b, #2c8753);
+
+      color: white;
+
+      display: flex;
+
+      justify-content: space-between;
+      align-items: center;
+
+      gap: 30px;
+    }
+
+    .contact-box h2 {
+      font-family: "Noto Kufi Arabic", sans-serif;
+
+      margin-bottom: 12px;
+    }
+
+    .contact-box p {
+      color: rgba(255, 255, 255, 0.76);
+
+      line-height: 2;
+    }
+
+    .contact-details {
+      min-width: 310px;
+
+      display: grid;
+
+      gap: 10px;
+    }
+
+    .contact-details a,
+    .contact-details div {
+      color: white;
+
+      padding: 13px 17px;
+
+      border-radius: 15px;
+
+      background: rgba(255, 255, 255, 0.10);
+    }
+
+    /* =========================================
+       FOOTER
+    ========================================= */
+
+    footer {
+      text-align: center;
+
+      padding: 30px;
+
+      background: #112f20;
+
+      color: rgba(255, 255, 255, 0.63);
 
       font-size: 12px;
     }
 
-    @media (max-width: 700px) {
+    footer strong {
+      color: white;
+    }
+
+    /* =========================================
+       RESPONSIVE
+    ========================================= */
+
+    @media (max-width: 950px) {
+
+      nav a:not(.back-home) {
+        display: none;
+      }
+
+      .intro-grid,
+      .quality-box {
+        grid-template-columns: 1fr;
+      }
+
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .product-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .contact-box {
+        flex-direction: column;
+
+        align-items: stretch;
+      }
+
+      .contact-details {
+        min-width: auto;
+      }
+    }
+
+    @media (max-width: 650px) {
 
       header {
-        padding: 18px 20px;
+        height: 78px;
       }
 
-      .brand-text span {
+      .brand p {
         display: none;
       }
 
-      .brand-text h2 {
-        font-size: 14px;
+      .brand h2 {
+        font-size: 13px;
       }
 
-      .home-button span {
-        display: none;
+      .logo {
+        width: 47px;
+        height: 47px;
       }
 
-      .home-button {
-        width: 45px;
-        height: 45px;
+      .hero {
+        min-height: 620px;
 
-        padding: 0;
-
-        justify-content: center;
+        background-position: 62% center;
       }
 
-      .icon {
-        width: 90px;
-        height: 90px;
-
-        font-size: 48px;
+      .hero-content {
+        padding: 70px 0;
       }
 
-      .description {
-        font-size: 15px;
+      .section {
+        padding: 70px 0;
       }
 
+      .intro-image {
+        height: 350px;
+      }
+
+      .mini-points,
+      .features-grid,
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .quality-image {
+        height: 320px;
+      }
+
+      .contact-box {
+        padding: 32px 23px;
+      }
     }
+
   </style>
 </head>
 
 <body>
 
-  <div class="page">
+  <!-- HEADER -->
+  <header>
 
-    <div class="shape-one"></div>
-    <div class="shape-two"></div>
-
-    <header>
+    <div class="container header-inner">
 
       <div class="brand">
 
@@ -370,67 +789,342 @@
           و
         </div>
 
-        <div class="brand-text">
+        <div>
+          <h2>شركة وادي الجمال</h2>
+          <p>للتجارة العامة - استيراد وتصدير المحدودة</p>
+        </div>
 
-          <h2>
-            شركة وادي الجمال
-          </h2>
+      </div>
 
-          <span>
-            للتجارة العامة - استيراد وتصدير المحدودة
-          </span>
+      <nav>
+        <a href="#about">عن القسم</a>
+        <a href="#quality">الجودة</a>
+        <a href="#contact">اتصل بنا</a>
+
+        <a href="index.html" class="back-home">
+          العودة للرئيسية ←
+        </a>
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="container">
+
+      <div class="hero-content">
+
+        <div class="hero-label">
+          قسم الفواكه والمنتجات الزراعية
+        </div>
+
+        <h1>
+          فواكه طازجة
+          <span>بجودة نثق بها</span>
+        </h1>
+
+        <p class="hero-description">
+          نقدم تشكيلة مختارة من أفضل الفواكه القادمة من تركيا،
+          إلى جانب منتجات محلية عالية الجودة، مع الحرص على
+          الطزاجة والنظافة وسلامة المنتج منذ الاختيار وحتى وصوله
+          إلى عملائنا.
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#contact" class="button button-outline">
+            تواصل معنا
+          </a>
 
         </div>
 
       </div>
 
-      <a href="index.html" class="home-button">
-        <span>العودة للرئيسية</span>
-        <b>←</b>
-      </a>
+    </div>
 
-    </header>
+  </section>
 
 
-    <main>
+  <!-- ABOUT -->
+  <section class="section intro" id="about">
 
-      <section class="hero">
+    <div class="container intro-grid">
 
-        <div class="icon">
-          🍊
+      <div class="intro-image">
+
+        <img
+          src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1200&q=85"
+          alt="مجموعة من الفواكه الطازجة"
+          loading="lazy">
+
+      </div>
+
+
+      <div class="intro-content">
+
+        <div class="small">
+          من المصدر إلى العميل
         </div>
 
-        <div class="badge">
-          شركة وادي الجمال
-        </div>
+        <h2>
+          فواكه تركية ومحلية مختارة بعناية
+        </h2>
 
-        <h1>
-          قسم الفواكه
-        </h1>
-
-        <p class="description">
-          استيراد وتجارة الفواكه الطازجة والمنتجات الزراعية المختارة
-          بعناية لتوفير أفضل مستويات الجودة لعملائنا.
+        <p>
+          في شركة وادي الجمال نهتم بتوفير فواكه ذات مستوى
+          عالٍ من الجودة والطزاجة. نستورد أصنافاً مختارة من
+          تركيا لما تتميز به من تنوع وجودة في المنتجات الزراعية،
+          كما نهتم بالمنتج المحلي ونتعامل مع مصادر موثوقة
+          لتوفير خيارات طازجة حسب الموسم.
         </p>
 
-        <div class="status">
+        <p>
+          هدفنا هو أن يصل المنتج بحالة جيدة، نظيفاً،
+          صحياً ومناسباً للتوزيع والبيع، مع المحافظة
+          قدر الإمكان على الجودة أثناء النقل والتخزين.
+        </p>
 
-          <div class="status-dot"></div>
 
-          سيتم إضافة محتوى قسم الفواكه قريباً
+        <div class="mini-points">
+
+          <div class="mini-point">
+            ✓ فواكه مستوردة من تركيا
+          </div>
+
+          <div class="mini-point">
+            ✓ منتجات محلية مختارة
+          </div>
+
+          <div class="mini-point">
+            ✓ اهتمام بالنظافة
+          </div>
+
+          <div class="mini-point">
+            ✓ اختيار حسب الجودة
+          </div>
 
         </div>
 
-      </section>
+      </div>
 
-    </main>
+    </div>
+
+  </section>
 
 
-    <footer>
-      جميع الحقوق محفوظة © 2026 شركة وادي الجمال
-    </footer>
+  <!-- FEATURES -->
+  <section class="section features">
 
-  </div>
+    <div class="container">
+
+      <div class="section-heading">
+
+        <div class="section-tag">
+          لماذا وادي الجمال؟
+        </div>
+
+        <h2>
+          الجودة في كل مرحلة
+        </h2>
+
+        <p>
+          نركز على مجموعة من النقاط الأساسية عند اختيار
+          وتوفير الفواكه لضمان منتج جيد ومناسب لعملائنا.
+        </p>
+
+      </div>
+
+
+      <div class="features-grid">
+
+        <div class="feature-card">
+
+          <div class="feature-icon">
+            🍃
+          </div>
+
+          <h3>
+            طازجة
+          </h3>
+
+          <p>
+            نختار المنتجات مع التركيز على الطزاجة
+            والحالة الجيدة والمظهر المناسب.
+          </p>
+
+        </div>
+
+
+        <div class="feature-card">
+
+          <div class="feature-icon">
+            ✨
+          </div>
+
+          <h3>
+            نظيفة
+          </h3>
+
+          <p>
+            الاهتمام بالنظافة وطريقة التعامل مع
+            المنتج من أهم أولوياتنا.
+          </p>
+
+        </div>
+
+
+        <div class="feature-card">
+
+          <div class="feature-icon">
+            ❤️
+          </div>
+
+          <h3>
+            صحية
+          </h3>
+
+          <p>
+            الفواكه جزء مهم من الغذاء اليومي،
+            لذلك نحرص على تقديم منتجات جيدة.
+          </p>
+
+        </div>
+
+
+        <div class="feature-card">
+
+          <div class="feature-icon">
+            🚚
+          </div>
+
+          <h3>
+            توريد موثوق
+          </h3>
+
+          <p>
+            نعمل على تنظيم التوريد والنقل
+            للحفاظ على جودة المنتجات قدر الإمكان.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- QUALITY -->
+  <section class="section quality" id="quality">
+
+    <div class="container quality-box">
+
+      <div>
+
+        <h2>
+          من الاختيار إلى التوريد
+        </h2>
+
+        <p>
+          جودة الفاكهة لا تعتمد على المصدر فقط،
+          بل على الاختيار والنقل والحفظ والتعامل السليم.
+          لذلك نركز على جميع المراحل التي تؤثر
+          على حالة المنتج عند وصوله.
+        </p>
+
+        <div class="quality-list">
+
+          <div>
+            ✓ اختيار المنتجات حسب الجودة والحالة
+          </div>
+
+          <div>
+            ✓ الاهتمام بالنقل والتخزين المناسب
+          </div>
+
+          <div>
+            ✓ توفير أصناف تركية ومحلية حسب الموسم
+          </div>
+
+          <div>
+            ✓ التعامل مع مصادر وموردين موثوقين
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="quality-image">
+
+        <img
+          src="https://images.unsplash.com/photo-1729622493745-03ca9590c64a?auto=format&fit=crop&w=1200&q=85"
+          alt="سوق فواكه طازجة"
+          loading="lazy">
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+
+    <div class="container">
+
+      <div class="contact-box">
+
+        <div>
+
+          <h2>
+            للاستفسار عن الفواكه والتوريد
+          </h2>
+
+          <p>
+            تواصل معنا لمعرفة الأصناف المتوفرة
+            ومعلومات المنتجات والتوريد.
+          </p>
+
+        </div>
+
+
+        <div class="contact-details">
+
+          <a href="tel:+9647508961468">
+            ☎ +964 750 896 1468
+          </a>
+
+          <a href="mailto:s12772222@gmail.com">
+            ✉ s12772222@gmail.com
+          </a>
+
+          <div>
+            📍 زاخو - بيدار - شارع الاستقبال
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <footer>
+
+    جميع الحقوق محفوظة © 2026
+    <strong>شركة وادي الجمال</strong>
+    للتجارة العامة - استيراد وتصدير المحدودة
+
+  </footer>
 
 </body>
 
