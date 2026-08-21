@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>قسم الأثاث | شركة وادي الجمال</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Cairo", sans-serif;
+      direction: rtl;
+
+      background: #442919;
+      color: #fff;
+
+      overflow-x: hidden;
+    }
+
+    .page {
+      min-height: 100vh;
+
+      display: flex;
+      flex-direction: column;
+
+      position: relative;
+      overflow: hidden;
+
+      background:
+        radial-gradient(
+          circle at 10% 15%,
+          rgba(255, 215, 170, 0.20),
+          transparent 28%
+        ),
+        radial-gradient(
+          circle at 90% 85%,
+          rgba(220, 158, 100, 0.18),
+          transparent 30%
+        ),
+        linear-gradient(
+          135deg,
+          #382014 0%,
+          #674028 48%,
+          #936340 100%
+        );
+    }
+
+    .shape-one {
+      width: 420px;
+      height: 420px;
+
+      position: absolute;
+
+      top: -220px;
+      right: -150px;
+
+      border-radius: 50%;
+
+      border: 70px solid rgba(255, 255, 255, 0.04);
+    }
+
+    .shape-two {
+      width: 500px;
+      height: 500px;
+
+      position: absolute;
+
+      bottom: -300px;
+      left: -200px;
+
+      border-radius: 50%;
+
+      border: 80px solid rgba(255, 255, 255, 0.04);
+    }
+
+    header {
+      width: 100%;
+
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      padding: 25px 6%;
+
+      position: relative;
+      z-index: 10;
+
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+      background: rgba(55, 31, 17, 0.2);
+
+      backdrop-filter: blur(14px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+
+      gap: 15px;
+    }
+
+    .logo {
+      width: 55px;
+      height: 55px;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      border-radius: 17px;
+
+      background: rgba(255, 255, 255, 0.14);
+
+      border: 1px solid rgba(255, 255, 255, 0.15);
+
+      font-family: "Noto Kufi Arabic", sans-serif;
+
+      font-size: 23px;
+      font-weight: 800;
+    }
+
+    .brand-text h2 {
+      font-family: "Noto Kufi Arabic", sans-serif;
+
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .brand-text span {
+      font-size: 12px;
+
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .home-button {
+      display: flex;
+      align-items: center;
+
+      gap: 9px;
+
+      padding: 11px 20px;
+
+      border-radius: 50px;
+
+      color: #fff;
+
+      text-decoration: none;
+
+      border: 1px solid rgba(255, 255, 255, 0.16);
+
+      background: rgba(255, 255, 255, 0.1);
+
+      font-size: 14px;
+      font-weight: 700;
+
+      transition: 0.3s ease;
+    }
+
+    .home-button:hover {
+      background: #fff;
+
+      color: #684128;
+
+      transform: translateY(-2px);
+    }
+
+    main {
+      flex: 1;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      position: relative;
+      z-index: 5;
+
+      padding: 70px 25px;
+    }
+
+    .hero {
+      width: 100%;
+      max-width: 1100px;
+
+      text-align: center;
+    }
+
+    .icon {
+      width: 110px;
+      height: 110px;
+
+      margin: 0 auto 30px;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      border-radius: 32px;
+
+      background: rgba(255, 255, 255, 0.12);
+
+      border: 1px solid rgba(255, 255, 255, 0.15);
+
+      backdrop-filter: blur(15px);
+
+      font-size: 58px;
+
+      box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.15);
+    }
+
+    .badge {
+      display: inline-block;
+
+      padding: 7px 18px;
+
+      margin-bottom: 20px;
+
+      border-radius: 50px;
+
+      background: rgba(255, 255, 255, 0.1);
+
+      border: 1px solid rgba(255, 255, 255, 0.13);
+
+      font-size: 13px;
+      font-weight: 700;
+
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    h1 {
+      font-family: "Noto Kufi Arabic", sans-serif;
+
+      font-size: clamp(42px, 7vw, 82px);
+
+      line-height: 1.4;
+
+      margin-bottom: 18px;
+
+      font-weight: 800;
+    }
+
+    .description {
+      max-width: 720px;
+
+      margin: 0 auto 40px;
+
+      font-size: 18px;
+
+      line-height: 2.1;
+
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+
+      gap: 10px;
+
+      padding: 13px 24px;
+
+      border-radius: 50px;
+
+      background: rgba(255, 255, 255, 0.12);
+
+      border: 1px solid rgba(255, 255, 255, 0.13);
+
+      color: #fff;
+
+      font-weight: 600;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+
+      border-radius: 50%;
+
+      background: #ffd49f;
+
+      box-shadow:
+        0 0 15px rgba(255, 212, 159, 0.9);
+    }
+
+    footer {
+      position: relative;
+      z-index: 5;
+
+      text-align: center;
+
+      padding: 20px;
+
+      color: rgba(255, 255, 255, 0.5);
+
+      font-size: 12px;
+    }
+
+    @media (max-width: 700px) {
+
+      header {
+        padding: 18px 20px;
+      }
+
+      .brand-text span {
+        display: none;
+      }
+
+      .brand-text h2 {
+        font-size: 14px;
+      }
+
+      .home-button span {
+        display: none;
+      }
+
+      .home-button {
+        width: 45px;
+        height: 45px;
+
+        padding: 0;
+
+        justify-content: center;
+      }
+
+      .icon {
+        width: 90px;
+        height: 90px;
+
+        font-size: 48px;
+      }
+
+      .description {
+        font-size: 15px;
+      }
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="page">
+
+    <div class="shape-one"></div>
+    <div class="shape-two"></div>
+
+    <header>
+
+      <div class="brand">
+
+        <div class="logo">
+          و
+        </div>
+
+        <div class="brand-text">
+
+          <h2>
+            شركة وادي الجمال
+          </h2>
+
+          <span>
+            للتجارة العامة - استيراد وتصدير المحدودة
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <a href="index.html" class="home-button">
+
+        <span>
+          العودة للرئيسية
+        </span>
+
+        <b>
+          ←
+        </b>
+
+      </a>
+
+    </header>
+
+
+    <main>
+
+      <section class="hero">
+
+        <div class="icon">
+          🛋️
+        </div>
+
+        <div class="badge">
+          شركة وادي الجمال
+        </div>
+
+        <h1>
+          قسم الأثاث
+        </h1>
+
+        <p class="description">
+          مجموعة مختارة من الأثاث المنزلي والمكتبي
+          بتصاميم عصرية وعملية تلبي مختلف الأذواق والاحتياجات.
+        </p>
+
+        <div class="status">
+
+          <div class="status-dot"></div>
+
+          الدخول إلى متجر الأثاث
+
+        </div>
+
+      </section>
+
+    </main>
+
+
+    <footer>
+      جميع الحقوق محفوظة © 2026 شركة وادي الجمال
+    </footer>
+
+  </div>
+
+</body>
+
+</html>
