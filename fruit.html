@@ -2,1129 +2,2958 @@
 <html lang="ar" dir="rtl">
 
 <head>
+
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
 
   <title>قسم الفواكه | شركة وادي الجمال</title>
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- =====================================================
+       GOOGLE FONTS
+  ====================================================== -->
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  >
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
 
   <link
     href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet">
+    rel="stylesheet"
+  >
+
 
   <style>
+
+    /* =====================================================
+       GENERAL
+    ====================================================== */
+
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
     }
 
+
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 110px;
     }
+
 
     body {
       font-family: "Cairo", sans-serif;
+
+      direction: rtl;
+
       background: #f6f9f5;
+
       color: #26372e;
+
       overflow-x: hidden;
     }
+
 
     a {
       text-decoration: none;
     }
+
 
     img {
       width: 100%;
       display: block;
     }
 
+
     .container {
       width: min(1160px, 90%);
+
       margin: auto;
     }
 
-    /* =========================================
+
+
+    /* =====================================================
        HEADER
-    ========================================= */
+    ====================================================== */
 
     header {
+
       height: 92px;
+
       position: sticky;
+
       top: 0;
+
       z-index: 1000;
 
-      background: rgba(255, 255, 255, 0.94);
+
+      background:
+        rgba(255, 255, 255, 0.95);
+
+
       backdrop-filter: blur(16px);
 
-      border-bottom: 1px solid rgba(20, 70, 40, 0.08);
+      -webkit-backdrop-filter: blur(16px);
+
+
+      border-bottom:
+        1px solid
+        rgba(20, 70, 40, 0.08);
+
+
+      box-shadow:
+        0 5px 25px
+        rgba(20, 55, 35, 0.04);
     }
 
+
     .header-inner {
+
       height: 100%;
 
+
       display: flex;
+
       align-items: center;
+
       justify-content: space-between;
     }
 
+
+
+    /* =====================================================
+       BRAND
+    ====================================================== */
+
     .brand {
+
       display: flex;
+
       align-items: center;
+
       gap: 14px;
     }
 
+
     .logo {
+
       width: 55px;
+
       height: 55px;
+
 
       border-radius: 18px;
 
+
       display: flex;
+
       align-items: center;
+
       justify-content: center;
 
-      background: linear-gradient(135deg, #133d28, #2d8254);
+
+      background:
+
+        linear-gradient(
+          135deg,
+          #133d28,
+          #2d8254
+        );
+
 
       color: white;
 
-      font-family: "Noto Kufi Arabic", sans-serif;
+
+      font-family:
+        "Noto Kufi Arabic",
+        sans-serif;
+
+
       font-size: 23px;
+
       font-weight: 800;
 
-      box-shadow: 0 12px 30px rgba(26, 105, 61, 0.22);
+
+      box-shadow:
+
+        0 12px 30px
+
+        rgba(26, 105, 61, 0.22);
     }
 
+
     .brand h2 {
-      font-family: "Noto Kufi Arabic", sans-serif;
+
+      font-family:
+        "Noto Kufi Arabic",
+        sans-serif;
+
+
       font-size: 17px;
+
+
       color: #153924;
     }
 
+
     .brand p {
+
       margin-top: 3px;
+
+
       font-size: 11px;
+
+
       color: #939d97;
     }
 
+
+
+    /* =====================================================
+       NAVIGATION
+    ====================================================== */
+
     nav {
+
       display: flex;
+
       align-items: center;
+
       gap: 8px;
     }
 
+
     nav a {
+
       color: #53645a;
 
-      padding: 9px 14px;
+
+      padding:
+        9px
+        14px;
+
 
       border-radius: 30px;
 
+
       font-size: 13px;
+
       font-weight: 700;
 
-      transition: 0.3s;
+
+      transition: 0.3s ease;
     }
 
+
     nav a:hover {
+
       color: #177042;
+
+
       background: #edf6ef;
     }
 
+
     .back-home {
+
       color: white !important;
+
+
       background: #17623b;
     }
 
+
     .back-home:hover {
+
       background: #21834f;
     }
 
-    /* =========================================
+
+
+    /* =====================================================
        HERO
-    ========================================= */
+    ====================================================== */
 
     .hero {
-      min-height: 660px;
+
+      min-height: 680px;
+
 
       position: relative;
 
+
       display: flex;
+
       align-items: center;
+
 
       color: white;
 
+
       background:
+
         linear-gradient(
+
           90deg,
-          rgba(7, 42, 25, 0.94) 0%,
-          rgba(11, 68, 38, 0.83) 46%,
-          rgba(11, 67, 39, 0.30) 100%
+
+          rgba(7, 42, 25, 0.95) 0%,
+
+          rgba(11, 68, 38, 0.85) 47%,
+
+          rgba(11, 67, 39, 0.28) 100%
+
         ),
-        url("https://images.unsplash.com/photo-1729622493745-03ca9590c64a?auto=format&fit=crop&w=1800&q=85");
+
+        url(
+          "https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1800&q=85"
+        );
+
 
       background-position: center;
+
       background-size: cover;
     }
 
-    .hero-content {
-      max-width: 690px;
 
-      padding: 90px 0;
+
+    .hero-content {
+
+      max-width: 700px;
+
+
+      padding:
+        95px
+        0;
     }
 
+
+
     .hero-label {
+
       display: inline-flex;
 
-      padding: 7px 17px;
 
-      border: 1px solid rgba(255, 255, 255, 0.19);
+      padding:
+
+        7px
+        17px;
+
+
+      border:
+
+        1px solid
+
+        rgba(255, 255, 255, 0.19);
+
+
       border-radius: 40px;
 
-      background: rgba(255, 255, 255, 0.10);
+
+      background:
+
+        rgba(255, 255, 255, 0.10);
+
 
       font-size: 13px;
+
       font-weight: 700;
+
 
       margin-bottom: 20px;
     }
 
-    .hero h1 {
-      font-family: "Noto Kufi Arabic", sans-serif;
 
-      font-size: clamp(40px, 6vw, 72px);
+
+    .hero h1 {
+
+      font-family:
+
+        "Noto Kufi Arabic",
+
+        sans-serif;
+
+
+      font-size:
+
+        clamp(
+          40px,
+          6vw,
+          72px
+        );
+
 
       line-height: 1.45;
+
 
       margin-bottom: 18px;
     }
 
+
+
     .hero h1 span {
-      color: #e8c95f;
+
+      color: #edcf65;
     }
 
+
+
     .hero-description {
-      max-width: 620px;
+
+      max-width: 640px;
+
 
       font-size: 17px;
+
+
       line-height: 2.2;
 
-      color: rgba(255, 255, 255, 0.82);
+
+      color:
+
+        rgba(
+          255,
+          255,
+          255,
+          0.83
+        );
+
 
       margin-bottom: 30px;
     }
 
+
+
     .hero-actions {
+
       display: flex;
+
       gap: 12px;
+
       flex-wrap: wrap;
     }
 
+
+
     .button {
+
       display: inline-flex;
+
       align-items: center;
+
       justify-content: center;
 
-      padding: 13px 24px;
+
+      padding:
+
+        13px
+        24px;
+
 
       border-radius: 50px;
 
+
       font-weight: 700;
+
       font-size: 14px;
 
-      transition: 0.3s;
+
+      transition: 0.3s ease;
     }
 
+
+
     .button-primary {
+
       background: #fff;
+
       color: #17623b;
     }
 
+
     .button-primary:hover {
-      transform: translateY(-3px);
+
+      transform:
+        translateY(-3px);
+
+
       background: #eef7f0;
     }
 
+
+
     .button-outline {
-      border: 1px solid rgba(255, 255, 255, 0.30);
+
+      border:
+
+        1px solid
+
+        rgba(255, 255, 255, 0.30);
+
 
       color: white;
-      background: rgba(255, 255, 255, 0.08);
+
+
+      background:
+
+        rgba(255, 255, 255, 0.08);
     }
+
 
     .button-outline:hover {
-      background: rgba(255, 255, 255, 0.16);
+
+      background:
+
+        rgba(255, 255, 255, 0.16);
     }
 
-    /* =========================================
-       SECTION COMMON
-    ========================================= */
+
+
+    /* =====================================================
+       COMMON SECTIONS
+    ====================================================== */
 
     .section {
-      padding: 100px 0;
+
+      padding:
+
+        100px
+        0;
     }
 
+
     .section-heading {
+
       max-width: 750px;
 
-      margin: 0 auto 50px;
+
+      margin:
+
+        0
+        auto
+        50px;
+
 
       text-align: center;
     }
 
+
     .section-tag {
+
       display: inline-block;
 
-      padding: 6px 17px;
+
+      padding:
+
+        6px
+        17px;
+
 
       border-radius: 40px;
 
+
       color: #257047;
+
+
       background: #eaf5ed;
 
+
       font-size: 12px;
+
       font-weight: 700;
+
 
       margin-bottom: 14px;
     }
 
-    .section-heading h2 {
-      font-family: "Noto Kufi Arabic", sans-serif;
 
-      font-size: clamp(28px, 4vw, 42px);
+    .section-heading h2 {
+
+      font-family:
+
+        "Noto Kufi Arabic",
+
+        sans-serif;
+
+
+      font-size:
+
+        clamp(
+          28px,
+          4vw,
+          42px
+        );
+
 
       color: #173a27;
 
+
       margin-bottom: 14px;
     }
 
+
     .section-heading p {
+
       color: #7c8981;
 
+
       line-height: 2.1;
+
 
       font-size: 15px;
     }
 
-    /* =========================================
-       INTRO
-    ========================================= */
+
+
+    /* =====================================================
+       ABOUT
+    ====================================================== */
 
     .intro {
+
       background: white;
     }
 
+
     .intro-grid {
+
       display: grid;
 
-      grid-template-columns: 1fr 1fr;
+
+      grid-template-columns:
+
+        1fr
+        1fr;
+
 
       gap: 60px;
+
 
       align-items: center;
     }
 
+
     .intro-image {
+
       height: 520px;
+
 
       overflow: hidden;
 
+
       border-radius: 35px;
 
-      box-shadow: 0 25px 60px rgba(24, 68, 42, 0.13);
+
+      box-shadow:
+
+        0 25px 60px
+
+        rgba(24, 68, 42, 0.13);
     }
 
+
     .intro-image img {
+
       height: 100%;
+
+
       object-fit: cover;
     }
 
+
     .intro-content .small {
+
       color: #268052;
 
+
       font-weight: 800;
+
 
       margin-bottom: 10px;
     }
 
+
     .intro-content h2 {
-      font-family: "Noto Kufi Arabic", sans-serif;
+
+      font-family:
+
+        "Noto Kufi Arabic",
+
+        sans-serif;
+
 
       color: #183b28;
 
-      font-size: clamp(28px, 4vw, 43px);
+
+      font-size:
+
+        clamp(
+          28px,
+          4vw,
+          43px
+        );
+
 
       line-height: 1.6;
+
 
       margin-bottom: 20px;
     }
 
+
     .intro-content p {
+
       color: #718078;
+
 
       line-height: 2.25;
 
+
       font-size: 15px;
+
 
       margin-bottom: 15px;
     }
 
+
     .mini-points {
+
       margin-top: 28px;
 
+
       display: grid;
-      grid-template-columns: 1fr 1fr;
+
+
+      grid-template-columns:
+
+        1fr
+        1fr;
+
 
       gap: 14px;
     }
 
+
     .mini-point {
+
       padding: 16px;
+
 
       border-radius: 17px;
 
+
       background: #f3f8f3;
+
 
       color: #335a43;
 
+
       font-weight: 700;
+
 
       font-size: 13px;
     }
 
-    /* =========================================
+
+
+    /* =====================================================
        FEATURES
-    ========================================= */
+    ====================================================== */
 
     .features {
+
       background:
+
         radial-gradient(
           circle at 8% 20%,
           rgba(36, 135, 77, 0.09),
           transparent 30%
         ),
+
         #f5f8f4;
     }
 
+
     .features-grid {
+
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+
+
+      grid-template-columns:
+
+        repeat(
+          4,
+          1fr
+        );
+
 
       gap: 20px;
     }
 
+
     .feature-card {
+
       background: white;
 
-      padding: 32px 25px;
+
+      padding:
+
+        32px
+        25px;
+
 
       border-radius: 24px;
 
-      border: 1px solid rgba(22, 84, 47, 0.07);
 
-      box-shadow: 0 15px 40px rgba(23, 52, 35, 0.05);
+      border:
 
-      transition: 0.3s;
+        1px solid
+
+        rgba(22, 84, 47, 0.07);
+
+
+      box-shadow:
+
+        0 15px 40px
+
+        rgba(23, 52, 35, 0.05);
+
+
+      transition: 0.3s ease;
     }
+
 
     .feature-card:hover {
-      transform: translateY(-6px);
+
+      transform:
+        translateY(-6px);
+
+
+      box-shadow:
+
+        0 22px 50px
+
+        rgba(23, 70, 42, 0.09);
     }
 
+
     .feature-icon {
+
       width: 58px;
+
       height: 58px;
+
 
       border-radius: 18px;
 
+
       display: flex;
+
       justify-content: center;
+
       align-items: center;
+
 
       background: #eaf6ed;
 
+
       font-size: 27px;
+
 
       margin-bottom: 20px;
     }
 
+
     .feature-card h3 {
+
       color: #244733;
 
+
       font-size: 17px;
+
 
       margin-bottom: 10px;
     }
 
+
     .feature-card p {
+
       color: #818c85;
 
+
       font-size: 13px;
+
 
       line-height: 2;
     }
 
-    /* =========================================
+
+
+    /* =====================================================
        PRODUCTS
-    ========================================= */
+    ====================================================== */
 
     .products {
+
       background: white;
     }
 
+
     .product-grid {
+
       display: grid;
 
-      grid-template-columns: repeat(3, 1fr);
+
+      grid-template-columns:
+
+        repeat(
+          3,
+          1fr
+        );
+
 
       gap: 24px;
     }
 
+
     .product-card {
+
       overflow: hidden;
+
 
       border-radius: 27px;
 
+
       background: #fff;
 
-      border: 1px solid #edf1ed;
 
-      box-shadow: 0 15px 45px rgba(28, 52, 37, 0.07);
+      border:
 
-      transition: 0.35s;
+        1px solid #edf1ed;
+
+
+      box-shadow:
+
+        0 15px 45px
+
+        rgba(28, 52, 37, 0.07);
+
+
+      transition: 0.35s ease;
     }
+
 
     .product-card:hover {
-      transform: translateY(-7px);
+
+      transform:
+        translateY(-7px);
+
+
+      box-shadow:
+
+        0 25px 55px
+
+        rgba(25, 70, 42, 0.12);
     }
 
+
     .product-image {
+
       height: 260px;
+
 
       overflow: hidden;
     }
 
+
     .product-image img {
+
       height: 100%;
+
+
       object-fit: cover;
 
-      transition: transform 0.5s;
+
+      transition:
+
+        transform
+        0.5s ease;
     }
+
 
     .product-card:hover img {
-      transform: scale(1.06);
+
+      transform:
+        scale(1.06);
     }
 
+
     .product-content {
+
       padding: 25px;
     }
 
+
     .product-content h3 {
-      font-family: "Noto Kufi Arabic", sans-serif;
+
+      font-family:
+
+        "Noto Kufi Arabic",
+
+        sans-serif;
+
 
       color: #214732;
 
+
       margin-bottom: 10px;
+
 
       font-size: 18px;
     }
 
+
     .product-content p {
+
       color: #7b8880;
 
+
       line-height: 2;
+
 
       font-size: 13px;
     }
 
-    /* =========================================
-       QUALITY
-    ========================================= */
+
+
+    /* =====================================================
+       COLD CHAIN / REFRIGERATED TRANSPORT
+    ====================================================== */
 
     .quality {
-      background: #173f2b;
+
+      position: relative;
+
+
+      overflow: hidden;
+
+
+      background:
+
+        radial-gradient(
+          circle at 8% 10%,
+          rgba(87, 185, 120, 0.10),
+          transparent 30%
+        ),
+
+        linear-gradient(
+          145deg,
+          #123622,
+          #194a30
+        );
+
+
       color: white;
     }
 
+
+
+    .quality::before {
+
+      content: "";
+
+
+      position: absolute;
+
+
+      width: 500px;
+
+      height: 500px;
+
+
+      left: -280px;
+
+      bottom: -300px;
+
+
+      border-radius: 50%;
+
+
+      border:
+
+        70px solid
+
+        rgba(255, 255, 255, 0.025);
+    }
+
+
+
     .quality-box {
+
+      position: relative;
+
+      z-index: 2;
+
+
       display: grid;
 
-      grid-template-columns: 1fr 1fr;
 
-      gap: 55px;
+      grid-template-columns:
+
+        1fr
+        1fr;
+
+
+      gap: 60px;
+
 
       align-items: center;
     }
 
-    .quality h2 {
-      font-family: "Noto Kufi Arabic", sans-serif;
 
-      font-size: clamp(28px, 4vw, 45px);
+    .quality-label {
+
+      display: inline-block;
+
+
+      margin-bottom: 15px;
+
+
+      padding:
+
+        6px
+        16px;
+
+
+      border-radius: 30px;
+
+
+      background:
+
+        rgba(255, 255, 255, 0.08);
+
+
+      border:
+
+        1px solid
+
+        rgba(255, 255, 255, 0.09);
+
+
+      color:
+
+        rgba(255, 255, 255, 0.75);
+
+
+      font-size: 12px;
+
+      font-weight: 700;
+    }
+
+
+    .quality h2 {
+
+      font-family:
+
+        "Noto Kufi Arabic",
+
+        sans-serif;
+
+
+      font-size:
+
+        clamp(
+          28px,
+          4vw,
+          45px
+        );
+
 
       line-height: 1.6;
+
 
       margin-bottom: 20px;
     }
 
+
     .quality p {
-      color: rgba(255, 255, 255, 0.72);
+
+      color:
+
+        rgba(
+          255,
+          255,
+          255,
+          0.72
+        );
+
 
       line-height: 2.2;
 
+
       margin-bottom: 25px;
+
+
+      font-size: 15px;
     }
 
+
     .quality-list {
+
       display: grid;
+
+
       gap: 12px;
     }
 
+
     .quality-list div {
-      padding: 14px 17px;
+
+      padding:
+
+        14px
+        17px;
+
 
       border-radius: 14px;
 
-      background: rgba(255, 255, 255, 0.08);
 
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      background:
+
+        rgba(
+          255,
+          255,
+          255,
+          0.08
+        );
+
+
+      border:
+
+        1px solid
+
+        rgba(
+          255,
+          255,
+          255,
+          0.08
+        );
+
+
+      color:
+
+        rgba(
+          255,
+          255,
+          255,
+          0.88
+        );
     }
 
+
+
+    /* =====================================================
+       REFRIGERATED FRUIT TRUCK IMAGE
+    ====================================================== */
+
     .quality-image {
-      height: 430px;
+
+      position: relative;
+
+
+      height: 500px;
+
+
+      border-radius: 32px;
+
+
+      overflow: hidden;
+
+
+      box-shadow:
+
+        0 30px 70px
+
+        rgba(0, 0, 0, 0.25);
+
+
+      border:
+
+        1px solid
+
+        rgba(255, 255, 255, 0.10);
+    }
+
+
+    .quality-image img {
+
+      width: 100%;
+
+      height: 100%;
+
+
+      object-fit: cover;
+
+
+      transition:
+
+        transform
+        0.7s ease;
+    }
+
+
+    .quality-image:hover img {
+
+      transform:
+        scale(1.04);
+    }
+
+
+
+    /* IMAGE LABEL */
+
+    .cold-chain-badge {
+
+      position: absolute;
+
+
+      right: 22px;
+
+      bottom: 22px;
+
+
+      padding:
+
+        13px
+        18px;
+
+
+      border-radius: 17px;
+
+
+      color: white;
+
+
+      background:
+
+        rgba(
+          13,
+          49,
+          30,
+          0.82
+        );
+
+
+      backdrop-filter:
+
+        blur(12px);
+
+
+      border:
+
+        1px solid
+
+        rgba(
+          255,
+          255,
+          255,
+          0.15
+        );
+
+
+      font-size: 13px;
+
+      font-weight: 700;
+    }
+
+
+
+    /* =====================================================
+       TURKEY + LOCAL
+    ====================================================== */
+
+    .sources {
+
+      background: #f7faf6;
+    }
+
+
+    .source-grid {
+
+      display: grid;
+
+
+      grid-template-columns:
+
+        repeat(
+          2,
+          1fr
+        );
+
+
+      gap: 25px;
+    }
+
+
+    .source-card {
+
+      position: relative;
+
+
+      overflow: hidden;
+
+
+      min-height: 330px;
+
+
+      padding: 35px;
+
 
       border-radius: 30px;
 
-      overflow: hidden;
+
+      display: flex;
+
+      flex-direction: column;
+
+      justify-content: flex-end;
+
+
+      color: white;
+
+
+      box-shadow:
+
+        0 20px 50px
+
+        rgba(22, 62, 38, 0.10);
     }
 
-    .quality-image img {
-      height: 100%;
-      object-fit: cover;
+
+    .turkey-source {
+
+      background:
+
+        linear-gradient(
+          to top,
+          rgba(10, 54, 30, 0.93),
+          rgba(10, 70, 38, 0.30)
+        ),
+
+        url(
+          "https://images.unsplash.com/photo-1577234286642-fc512a5f8f11?auto=format&fit=crop&w=1200&q=85"
+        );
+
+
+      background-size: cover;
+
+      background-position: center;
     }
 
-    /* =========================================
-       CONTACT CTA
-    ========================================= */
+
+    .local-source {
+
+      background:
+
+        linear-gradient(
+          to top,
+          rgba(39, 70, 28, 0.93),
+          rgba(40, 95, 37, 0.30)
+        ),
+
+        url(
+          "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=1200&q=85"
+        );
+
+
+      background-size: cover;
+
+      background-position: center;
+    }
+
+
+    .source-icon {
+
+      width: 52px;
+
+      height: 52px;
+
+
+      margin-bottom: 18px;
+
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+
+      border-radius: 16px;
+
+
+      background:
+
+        rgba(255, 255, 255, 0.15);
+
+
+      border:
+
+        1px solid
+
+        rgba(255, 255, 255, 0.15);
+
+
+      font-size: 24px;
+    }
+
+
+    .source-card h3 {
+
+      font-family:
+
+        "Noto Kufi Arabic",
+
+        sans-serif;
+
+
+      font-size: 24px;
+
+
+      margin-bottom: 10px;
+    }
+
+
+    .source-card p {
+
+      max-width: 470px;
+
+
+      color:
+
+        rgba(255, 255, 255, 0.77);
+
+
+      line-height: 2;
+
+
+      font-size: 14px;
+    }
+
+
+
+    /* =====================================================
+       CONTACT
+    ====================================================== */
 
     .contact {
+
       background: #f6f8f5;
     }
 
+
     .contact-box {
+
       padding: 55px;
+
 
       border-radius: 35px;
 
+
+      color: white;
+
+
+      display: flex;
+
+
+      justify-content: space-between;
+
+
+      align-items: center;
+
+
+      gap: 30px;
+
+
       background:
+
         radial-gradient(
           circle at 10% 10%,
           rgba(255, 216, 86, 0.15),
           transparent 30%
         ),
-        linear-gradient(135deg, #17633b, #2c8753);
 
-      color: white;
+        linear-gradient(
+          135deg,
+          #17633b,
+          #2c8753
+        );
 
-      display: flex;
 
-      justify-content: space-between;
-      align-items: center;
+      box-shadow:
 
-      gap: 30px;
+        0 22px 60px
+
+        rgba(24, 103, 59, 0.16);
     }
 
+
     .contact-box h2 {
-      font-family: "Noto Kufi Arabic", sans-serif;
+
+      font-family:
+
+        "Noto Kufi Arabic",
+
+        sans-serif;
+
 
       margin-bottom: 12px;
     }
 
+
     .contact-box p {
-      color: rgba(255, 255, 255, 0.76);
+
+      color:
+
+        rgba(255, 255, 255, 0.76);
+
 
       line-height: 2;
     }
 
+
     .contact-details {
+
       min-width: 310px;
 
+
       display: grid;
+
 
       gap: 10px;
     }
 
+
     .contact-details a,
     .contact-details div {
+
       color: white;
 
-      padding: 13px 17px;
+
+      padding:
+
+        13px
+        17px;
+
 
       border-radius: 15px;
 
-      background: rgba(255, 255, 255, 0.10);
+
+      background:
+
+        rgba(255, 255, 255, 0.10);
+
+
+      border:
+
+        1px solid
+
+        rgba(255, 255, 255, 0.07);
     }
 
-    /* =========================================
+
+
+    /* =====================================================
        FOOTER
-    ========================================= */
+    ====================================================== */
 
     footer {
+
       text-align: center;
+
 
       padding: 30px;
 
+
       background: #112f20;
 
-      color: rgba(255, 255, 255, 0.63);
+
+      color:
+
+        rgba(
+          255,
+          255,
+          255,
+          0.63
+        );
+
 
       font-size: 12px;
     }
 
+
     footer strong {
+
       color: white;
     }
 
-    /* =========================================
-       RESPONSIVE
-    ========================================= */
 
-    @media (max-width: 950px) {
+
+    /* =====================================================
+       TABLET
+    ====================================================== */
+
+    @media
+    (max-width: 950px) {
+
 
       nav a:not(.back-home) {
+
         display: none;
       }
 
+
       .intro-grid,
       .quality-box {
-        grid-template-columns: 1fr;
+
+        grid-template-columns:
+          1fr;
       }
+
 
       .features-grid {
-        grid-template-columns: repeat(2, 1fr);
+
+        grid-template-columns:
+
+          repeat(
+            2,
+            1fr
+          );
       }
+
 
       .product-grid {
-        grid-template-columns: 1fr 1fr;
+
+        grid-template-columns:
+
+          repeat(
+            2,
+            1fr
+          );
       }
 
+
+      .quality-image {
+
+        height: 450px;
+      }
+
+
       .contact-box {
+
         flex-direction: column;
+
 
         align-items: stretch;
       }
 
+
       .contact-details {
+
         min-width: auto;
       }
+
     }
 
-    @media (max-width: 650px) {
+
+
+    /* =====================================================
+       MOBILE
+    ====================================================== */
+
+    @media
+    (max-width: 650px) {
+
+
+      html {
+
+        scroll-padding-top: 90px;
+      }
+
 
       header {
+
         height: 78px;
       }
 
+
       .brand p {
+
         display: none;
       }
 
+
       .brand h2 {
+
         font-size: 13px;
       }
 
+
       .logo {
+
         width: 47px;
+
         height: 47px;
       }
 
+
+      .back-home {
+
+        padding:
+
+          9px
+          11px;
+      }
+
+
       .hero {
+
         min-height: 620px;
 
-        background-position: 62% center;
+
+        background-position:
+
+          62%
+          center;
       }
+
 
       .hero-content {
-        padding: 70px 0;
+
+        padding:
+
+          70px
+          0;
       }
+
 
       .section {
-        padding: 70px 0;
+
+        padding:
+
+          70px
+          0;
       }
 
+
       .intro-image {
+
         height: 350px;
       }
 
+
       .mini-points,
       .features-grid,
-      .product-grid {
-        grid-template-columns: 1fr;
+      .product-grid,
+      .source-grid {
+
+        grid-template-columns:
+          1fr;
       }
+
 
       .quality-image {
-        height: 320px;
+
+        height: 350px;
       }
 
-      .contact-box {
-        padding: 32px 23px;
+
+      .cold-chain-badge {
+
+        right: 15px;
+
+        bottom: 15px;
+
+
+        font-size: 11px;
       }
+
+
+      .source-card {
+
+        min-height: 300px;
+
+
+        padding: 25px;
+      }
+
+
+      .contact-box {
+
+        padding:
+
+          32px
+          23px;
+      }
+
     }
 
   </style>
+
 </head>
+
+
 
 <body>
 
-  <!-- HEADER -->
+
+  <!-- =====================================================
+       HEADER
+  ====================================================== -->
+
   <header>
 
     <div class="container header-inner">
 
+
       <div class="brand">
 
+
         <div class="logo">
+
           و
+
         </div>
 
+
         <div>
-          <h2>شركة وادي الجمال</h2>
-          <p>للتجارة العامة - استيراد وتصدير المحدودة</p>
+
+
+          <h2>
+
+            شركة وادي الجمال
+
+          </h2>
+
+
+          <p>
+
+            للتجارة العامة - استيراد وتصدير المحدودة
+
+          </p>
+
+
         </div>
+
 
       </div>
 
-      <nav>
-        <a href="#about">عن القسم</a>
-        <a href="#quality">الجودة</a>
-        <a href="#contact">اتصل بنا</a>
 
-        <a href="index.html" class="back-home">
-          العودة للرئيسية ←
+
+      <nav>
+
+
+        <a href="#about">
+
+          عن القسم
+
         </a>
+
+
+        <a href="#products">
+
+          منتجاتنا
+
+        </a>
+
+
+        <a href="#quality">
+
+          النقل والتبريد
+
+        </a>
+
+
+        <a href="#contact">
+
+          اتصل بنا
+
+        </a>
+
+
+        <a
+          href="index.html"
+          class="back-home"
+        >
+
+          العودة للرئيسية ←
+
+        </a>
+
+
       </nav>
+
 
     </div>
 
   </header>
 
 
-  <!-- HERO -->
+
+  <!-- =====================================================
+       HERO
+  ====================================================== -->
+
   <section class="hero">
+
 
     <div class="container">
 
+
       <div class="hero-content">
 
+
         <div class="hero-label">
+
           قسم الفواكه والمنتجات الزراعية
+
         </div>
 
+
+
         <h1>
+
           فواكه طازجة
-          <span>بجودة نثق بها</span>
+
+          <span>
+
+            بجودة نثق بها
+
+          </span>
+
         </h1>
 
+
+
         <p class="hero-description">
-          نقدم تشكيلة مختارة من أفضل الفواكه القادمة من تركيا،
-          إلى جانب منتجات محلية عالية الجودة، مع الحرص على
-          الطزاجة والنظافة وسلامة المنتج منذ الاختيار وحتى وصوله
-          إلى عملائنا.
+
+          نقدم تشكيلة مختارة من أفضل الفواكه القادمة
+          من تركيا إلى جانب المنتجات المحلية،
+          مع الاهتمام بالطزاجة والنظافة والجودة
+          والمحافظة على المنتجات أثناء النقل والتخزين
+          وحتى وصولها إلى عملائنا.
+
         </p>
+
+
 
         <div class="hero-actions">
 
-          <a href="#contact" class="button button-outline">
-            تواصل معنا
+
+          <a
+            href="#products"
+            class="button button-primary"
+          >
+
+            تعرف على منتجاتنا
+
           </a>
+
+
+          <a
+            href="#contact"
+            class="button button-outline"
+          >
+
+            تواصل معنا
+
+          </a>
+
 
         </div>
 
+
       </div>
 
+
     </div>
+
 
   </section>
 
 
-  <!-- ABOUT -->
-  <section class="section intro" id="about">
+
+  <!-- =====================================================
+       ABOUT
+  ====================================================== -->
+
+  <section
+    class="section intro"
+    id="about"
+  >
+
 
     <div class="container intro-grid">
 
+
       <div class="intro-image">
 
+
         <img
+
           src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1200&q=85"
-          alt="مجموعة من الفواكه الطازجة"
-          loading="lazy">
+
+          alt="مجموعة متنوعة من الفواكه الطازجة"
+
+          loading="lazy"
+
+        >
+
 
       </div>
+
 
 
       <div class="intro-content">
 
+
         <div class="small">
+
           من المصدر إلى العميل
+
         </div>
 
+
+
         <h2>
+
           فواكه تركية ومحلية مختارة بعناية
+
         </h2>
 
-        <p>
-          في شركة وادي الجمال نهتم بتوفير فواكه ذات مستوى
-          عالٍ من الجودة والطزاجة. نستورد أصنافاً مختارة من
-          تركيا لما تتميز به من تنوع وجودة في المنتجات الزراعية،
-          كما نهتم بالمنتج المحلي ونتعامل مع مصادر موثوقة
-          لتوفير خيارات طازجة حسب الموسم.
-        </p>
+
 
         <p>
-          هدفنا هو أن يصل المنتج بحالة جيدة، نظيفاً،
-          صحياً ومناسباً للتوزيع والبيع، مع المحافظة
-          قدر الإمكان على الجودة أثناء النقل والتخزين.
+
+          في شركة وادي الجمال نهتم بتوفير فواكه
+          ذات مستوى عالٍ من الجودة والطزاجة.
+          نستورد مجموعة متنوعة من الفواكه من تركيا،
+          بالإضافة إلى توفير منتجات محلية مختارة
+          حسب الموسم والتوفر.
+
         </p>
+
+
+
+        <p>
+
+          نحرص على اختيار المنتجات الجيدة والنظيفة،
+          والاهتمام بطريقة النقل والحفظ والتخزين،
+          بهدف وصول الفواكه بحالة ممتازة
+          ومناسبة للتوزيع والبيع.
+
+        </p>
+
 
 
         <div class="mini-points">
 
+
           <div class="mini-point">
+
             ✓ فواكه مستوردة من تركيا
+
           </div>
 
+
           <div class="mini-point">
+
             ✓ منتجات محلية مختارة
+
           </div>
 
+
           <div class="mini-point">
+
             ✓ اهتمام بالنظافة
+
           </div>
 
+
           <div class="mini-point">
-            ✓ اختيار حسب الجودة
+
+            ✓ جودة وطزاجة
+
           </div>
+
 
         </div>
 
+
       </div>
 
+
     </div>
+
 
   </section>
 
 
-  <!-- FEATURES -->
+
+  <!-- =====================================================
+       FEATURES
+  ====================================================== -->
+
   <section class="section features">
+
 
     <div class="container">
 
+
       <div class="section-heading">
 
+
         <div class="section-tag">
+
           لماذا وادي الجمال؟
+
         </div>
 
+
+
         <h2>
+
           الجودة في كل مرحلة
+
         </h2>
 
+
+
         <p>
-          نركز على مجموعة من النقاط الأساسية عند اختيار
-          وتوفير الفواكه لضمان منتج جيد ومناسب لعملائنا.
+
+          نركز على اختيار المنتجات وطريقة نقلها
+          وحفظها للمساعدة في المحافظة على الجودة
+          والطزاجة حتى وصولها إلى السوق.
+
         </p>
 
+
       </div>
+
 
 
       <div class="features-grid">
 
+
+        <!-- FRESH -->
+
         <div class="feature-card">
 
+
           <div class="feature-icon">
+
             🍃
+
           </div>
 
+
           <h3>
+
             طازجة
+
           </h3>
 
+
           <p>
+
             نختار المنتجات مع التركيز على الطزاجة
             والحالة الجيدة والمظهر المناسب.
+
           </p>
+
 
         </div>
 
 
+
+        <!-- CLEAN -->
+
         <div class="feature-card">
 
+
           <div class="feature-icon">
+
             ✨
+
           </div>
 
+
           <h3>
+
             نظيفة
+
           </h3>
 
+
           <p>
-            الاهتمام بالنظافة وطريقة التعامل مع
-            المنتج من أهم أولوياتنا.
+
+            نهتم بالنظافة وطريقة التعامل
+            مع الفواكه خلال مراحل التوريد.
+
           </p>
+
 
         </div>
 
 
+
+        <!-- HEALTH -->
+
         <div class="feature-card">
 
+
           <div class="feature-icon">
+
             ❤️
+
           </div>
 
+
           <h3>
+
             صحية
+
           </h3>
 
+
           <p>
-            الفواكه جزء مهم من الغذاء اليومي،
-            لذلك نحرص على تقديم منتجات جيدة.
+
+            نهتم بتوفير فواكه جيدة وطازجة
+            لتكون جزءاً صحياً من الغذاء اليومي.
+
           </p>
+
 
         </div>
 
+
+
+        <!-- REFRIGERATION -->
 
         <div class="feature-card">
 
+
           <div class="feature-icon">
-            🚚
+
+            ❄️
+
           </div>
+
 
           <h3>
-            توريد موثوق
+
+            نقل مبرد
+
           </h3>
 
+
           <p>
-            نعمل على تنظيم التوريد والنقل
-            للحفاظ على جودة المنتجات قدر الإمكان.
+
+            يتم الاعتماد على البرادات المناسبة
+            لنقل المنتجات التي تحتاج إلى
+            درجات حرارة مناسبة أثناء الرحلة.
+
           </p>
 
+
         </div>
+
 
       </div>
 
+
     </div>
+
 
   </section>
 
 
-  <!-- QUALITY -->
-  <section class="section quality" id="quality">
 
-    <div class="container quality-box">
+  <!-- =====================================================
+       PRODUCTS
+  ====================================================== -->
 
-      <div>
+  <section
+    class="section products"
+    id="products"
+  >
 
-        <h2>
-          من الاختيار إلى التوريد
-        </h2>
-
-        <p>
-          جودة الفاكهة لا تعتمد على المصدر فقط،
-          بل على الاختيار والنقل والحفظ والتعامل السليم.
-          لذلك نركز على جميع المراحل التي تؤثر
-          على حالة المنتج عند وصوله.
-        </p>
-
-        <div class="quality-list">
-
-          <div>
-            ✓ اختيار المنتجات حسب الجودة والحالة
-          </div>
-
-          <div>
-            ✓ الاهتمام بالنقل والتخزين المناسب
-          </div>
-
-          <div>
-            ✓ توفير أصناف تركية ومحلية حسب الموسم
-          </div>
-
-          <div>
-            ✓ التعامل مع مصادر وموردين موثوقين
-          </div>
-
-        </div>
-
-      </div>
-
-
-      <div class="quality-image">
-
-        <img
-          src="https://images.unsplash.com/photo-1729622493745-03ca9590c64a?auto=format&fit=crop&w=1200&q=85"
-          alt="سوق فواكه طازجة"
-          loading="lazy">
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- CONTACT -->
-  <section class="section contact" id="contact">
 
     <div class="container">
 
+
+      <div class="section-heading">
+
+
+        <div class="section-tag">
+
+          منتجاتنا
+
+        </div>
+
+
+
+        <h2>
+
+          تشكيلة متنوعة من الفواكه
+
+        </h2>
+
+
+
+        <p>
+
+          تختلف الأصناف حسب الموسم والتوفر،
+          ونحرص على اختيار المنتجات المناسبة
+          من المصادر التركية والمحلية.
+
+        </p>
+
+
+      </div>
+
+
+
+      <div class="product-grid">
+
+
+        <!-- APPLES -->
+
+        <article class="product-card">
+
+
+          <div class="product-image">
+
+
+            <img
+
+              src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=900&q=85"
+
+              alt="تفاح طازج"
+
+              loading="lazy"
+
+            >
+
+
+          </div>
+
+
+
+          <div class="product-content">
+
+
+            <h3>
+
+              التفاح
+
+            </h3>
+
+
+            <p>
+
+              أصناف متنوعة من التفاح المختار
+              بعناية من حيث الطزاجة والجودة
+              والحالة المناسبة للتوريد.
+
+            </p>
+
+
+          </div>
+
+
+        </article>
+
+
+
+        <!-- CITRUS -->
+
+        <article class="product-card">
+
+
+          <div class="product-image">
+
+
+            <img
+
+              src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=900&q=85"
+
+              alt="البرتقال والحمضيات"
+
+              loading="lazy"
+
+            >
+
+
+          </div>
+
+
+
+          <div class="product-content">
+
+
+            <h3>
+
+              الحمضيات
+
+            </h3>
+
+
+            <p>
+
+              البرتقال واليوسفي وغيرها
+              من الحمضيات الطازجة حسب
+              الموسم ومصادر التوريد المتوفرة.
+
+            </p>
+
+
+          </div>
+
+
+        </article>
+
+
+
+        <!-- GRAPES -->
+
+        <article class="product-card">
+
+
+          <div class="product-image">
+
+
+            <img
+
+              src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=900&q=85"
+
+              alt="عنب طازج"
+
+              loading="lazy"
+
+            >
+
+
+          </div>
+
+
+
+          <div class="product-content">
+
+
+            <h3>
+
+              العنب
+
+            </h3>
+
+
+            <p>
+
+              أنواع مختلفة من العنب
+              الطازج يتم توفيرها
+              حسب الموسم والتوفر.
+
+            </p>
+
+
+          </div>
+
+
+        </article>
+
+
+      </div>
+
+
+    </div>
+
+
+  </section>
+
+
+
+  <!-- =====================================================
+       SOURCES
+  ====================================================== -->
+
+  <section class="section sources">
+
+
+    <div class="container">
+
+
+      <div class="section-heading">
+
+
+        <div class="section-tag">
+
+          مصادر منتجاتنا
+
+        </div>
+
+
+
+        <h2>
+
+          من تركيا ومن المنتج المحلي
+
+        </h2>
+
+
+
+        <p>
+
+          نعتمد على أكثر من مصدر لتوفير تشكيلة
+          متنوعة من المنتجات واختيار الأصناف
+          المناسبة حسب الموسم والجودة.
+
+        </p>
+
+
+      </div>
+
+
+
+      <div class="source-grid">
+
+
+        <!-- TURKEY -->
+
+        <div class="source-card turkey-source">
+
+
+          <div class="source-icon">
+
+            🇹🇷
+
+          </div>
+
+
+          <h3>
+
+            فواكه من تركيا
+
+          </h3>
+
+
+          <p>
+
+            نستورد مجموعة من الفواكه التركية
+            المختارة بعناية، مع الاهتمام بالجودة
+            والتعبئة والنقل المناسب حتى وصولها.
+
+          </p>
+
+
+        </div>
+
+
+
+        <!-- LOCAL -->
+
+        <div class="source-card local-source">
+
+
+          <div class="source-icon">
+
+            🌿
+
+          </div>
+
+
+          <h3>
+
+            فواكه محلية
+
+          </h3>
+
+
+          <p>
+
+            ندعم أيضاً المنتجات المحلية الجيدة
+            ونوفر أصنافاً موسمية مختارة
+            من مصادر محلية موثوقة.
+
+          </p>
+
+
+        </div>
+
+
+      </div>
+
+
+    </div>
+
+
+  </section>
+
+
+
+  <!-- =====================================================
+       REFRIGERATED TRANSPORT
+  ====================================================== -->
+
+  <section
+    class="section quality"
+    id="quality"
+  >
+
+
+    <div class="container quality-box">
+
+
+      <!-- TEXT -->
+
+      <div>
+
+
+        <div class="quality-label">
+
+          النقل المبرد • Cold Chain
+
+        </div>
+
+
+
+        <h2>
+
+          برادات مخصصة للحفاظ
+          على جودة الفواكه
+
+        </h2>
+
+
+
+        <p>
+
+          الفواكه المستوردة تحتاج إلى عناية خلال الرحلة،
+          لذلك يتم نقل المنتجات المناسبة داخل
+          شاحنات وحاويات مبردة للمساعدة في المحافظة
+          على درجات الحرارة المناسبة والطزاجة والجودة
+          أثناء النقل وحتى وصولها إلى السوق.
+
+        </p>
+
+
+
+        <p>
+
+          النقل المبرد يساعد على حماية المنتجات
+          من الحرارة المرتفعة وتقليل تدهور حالتها،
+          وهو جزء مهم من عملية توريد الفواكه
+          لمسافات طويلة.
+
+        </p>
+
+
+
+        <div class="quality-list">
+
+
+          <div>
+
+            ❄️ نقل الفواكه بواسطة برادات وحاويات مبردة
+
+          </div>
+
+
+          <div>
+
+            🌡️ المحافظة على درجة الحرارة المناسبة أثناء النقل
+
+          </div>
+
+
+          <div>
+
+            🍎 المحافظة على الطزاجة وجودة المنتجات
+
+          </div>
+
+
+          <div>
+
+            🧼 الاهتمام بالنظافة وطريقة التخزين والتوريد
+
+          </div>
+
+
+          <div>
+
+            🚚 تنظيم عملية النقل من المصدر إلى السوق
+
+          </div>
+
+
+        </div>
+
+
+      </div>
+
+
+
+      <!-- =================================================
+           REFRIGERATED FRUIT TRUCK IMAGE
+      ================================================== -->
+
+      <div class="quality-image">
+
+
+        <img
+
+          src="https://0f92651c37.clvaw-cdnwnd.com/36ac8402641c83e3a896b669131b452e/200000216-9de229de24/1000063659-0.jpeg?ph=0f92651c37"
+
+          alt="براد فواكه مبرد محمل بالفواكه الطازجة"
+
+          loading="lazy"
+
+        >
+
+
+
+        <div class="cold-chain-badge">
+
+          ❄️ نقل الفواكه بالبرادات المبردة
+
+        </div>
+
+
+      </div>
+
+
+    </div>
+
+
+  </section>
+
+
+
+  <!-- =====================================================
+       CONTACT
+  ====================================================== -->
+
+  <section
+    class="section contact"
+    id="contact"
+  >
+
+
+    <div class="container">
+
+
       <div class="contact-box">
+
 
         <div>
 
+
           <h2>
+
             للاستفسار عن الفواكه والتوريد
+
           </h2>
 
+
           <p>
+
             تواصل معنا لمعرفة الأصناف المتوفرة
-            ومعلومات المنتجات والتوريد.
+            ومعلومات المنتجات والتوريد
+            والاستيراد.
+
           </p>
 
+
         </div>
+
 
 
         <div class="contact-details">
 
-          <a href="tel:+9647508961468">
+
+          <a
+            href="tel:+9647508961468"
+            style="direction:ltr;"
+          >
+
             ☎ +9647508961468
+
           </a>
 
-          <a href="mailto:s12772222@gmail.com">
+
+          <a
+            href="mailto:s12772222@gmail.com"
+          >
+
             ✉ s12772222@gmail.com
+
           </a>
+
 
           <div>
-            📍 زاخو - بيدار - شارع الاستقبال
+
+            📍 زاخو - طريق ابراهيم خليل - ساحة الفواكه - مكتب 49
           </div>
+
 
         </div>
 
+
       </div>
 
+
     </div>
+
 
   </section>
 
 
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
   <footer>
 
+
     جميع الحقوق محفوظة © 2026
-    <strong>شركة وادي الجمال</strong>
+
+
+    <strong>
+
+      شركة وادي الجمال
+
+    </strong>
+
+
     للتجارة العامة - استيراد وتصدير المحدودة
 
+
   </footer>
+
 
 </body>
 
